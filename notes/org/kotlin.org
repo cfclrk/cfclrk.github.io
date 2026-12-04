@@ -1,0 +1,9 @@
+#+TITLE: Kotlin
+#+SETUPFILE: ../setup.org
+
+* How I set up Kotlin
+
+  - Emacs major mode: [[https://gitlab.com/bricka/emacs-kotlin-ts-mode][kotlin-ts-mode]]
+  - Tree-sitter grammar: https://github.com/fwcd/tree-sitter-kotlin
+  - LSP language server: https://github.com/Kotlin/kotlin-lsp
+    - Install with =brew install JetBrains/utils/kotlin-lsp=
